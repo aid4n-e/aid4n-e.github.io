@@ -28,6 +28,11 @@
   tag: ""
   file: /assets/audio/pieces.mp3
   
+- title: "ethereal, drum & bass"
+  note: "A stereo-widened synth arpeggiation accenting drums & bass."
+  tag: ""
+  file: /assets/audio/bradarp.mp3
+
 - title: "ethereal, jungle, drum & bass"
   note: "I love early 2000s jungle and d&b! I made this for a friend's fish-themed game jam project."
   tag: ""
